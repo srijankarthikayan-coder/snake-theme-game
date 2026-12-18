@@ -1,0 +1,6 @@
+{
+  "name": "Retro Snake Arcade PWA",
+  "description": "Feature-rich retro snake game with arcade sound effects, power-ups, multiple game modes, customizable color themes, achievement badges, and full PWA offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
